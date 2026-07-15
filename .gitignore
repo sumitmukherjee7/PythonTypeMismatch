@@ -1,0 +1,40 @@
+# Python and pytest
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+.pytest_cache/
+
+# Pipeline generated directories
+_instrumented/
+logs/
+results/
+target/
+
+#Other Directories
+Trial
+
+# Temporary and downloaded files
+*.tar.gz
+*.whl
+*.txt
+*.csv
+*.log
+*.jsonl
+*.json
+*.sh
+*.py
+
+# Exceptions for the core pipeline
+!library_checker/
+!library_checker/**/*.py
+!check_genuine_bugs.py
+!generate_csv.py
+
+# Keep markdown reports
+!*.md
